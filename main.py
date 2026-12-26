@@ -1,4 +1,4 @@
-"""Line to alarm clock, 160 gate, deadpan bargain. Stdlib only; writes entry.txt."""
+"""One line to the alarm clock, 160 gate, a deadpan bargain. Stdlib only; writes entry.txt."""
 import os
 from pathlib import Path
 
