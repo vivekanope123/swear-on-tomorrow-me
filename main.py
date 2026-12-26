@@ -2,7 +2,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "Five more minutes and I'll be asleep by nine tonight, I swear on tomorrow-me, who has never once kept a promise I made him."
+ENTRY = "Five more minutes and I'll be asleep by nine tonight, I swear on tomorrow-me — a man who has never once honoured a promise I made him."
 
 def main():
     out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
